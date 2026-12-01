@@ -1,0 +1,57 @@
+{
+  "login": "ayush-dev-001",
+  "displayName": "Ayush Tripathi",
+  "plateText": "AYUSH TRIPATHI",
+  "timezone": "Asia/Kolkata",
+  "tzLabel": "IST",
+  "tagline": "TypeScript developer. Working on WardVoice right now.",
+  "subline": "B.Tech CSE @ LPU  ·  Freelance SWE  ·  India",
+  "includePrivateContributions": false,
+  "pinned": [
+    "WardVoice",
+    "LPU_Project",
+    "Cardio",
+    "FlagFlow",
+    "waste-managment",
+    "reactProject"
+  ],
+  "descriptions": {
+    "WardVoice": "Voice-first documentation & handover for hospital ward doctors.",
+    "LPU_Project": "ProjectPulse: a project-monitoring platform for LPU teams. I lead this one.",
+    "Cardio": "CardioScope: heart-disease prediction experiments in Jupyter.",
+    "FlagFlow": "Feature flag management system: toggle, target and roll out safely.",
+    "waste-managment": "Hostel mess food-waste tracking and management.",
+    "reactProject": "Hand-written React, no AI. Employee dashboard + login to revise fundamentals."
+  },
+  "excludeLanguagesFrom": [
+    "skills-"
+  ],
+  "now": [
+    [
+      "$ whoami",
+      "ayush: B.Tech CSE student, freelance software engineer"
+    ],
+    [
+      "$ cat now.txt",
+      "building WardVoice: voice notes -> ward handover docs"
+    ],
+    [
+      "$ ls ~/learning",
+      "dsa-in-cpp/  system-design/  next.js/"
+    ],
+    [
+      "$ echo $OPEN_TO",
+      "SWE internships · freelance builds · hackathons"
+    ]
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ayush-dev-001"
+    },
+    {
+      "label": "LeetCode repo",
+      "url": "https://github.com/ayush-dev-001/leetcode"
+    }
+  ]
+}
