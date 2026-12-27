@@ -4,17 +4,17 @@
 <clipPath id="bar"><rect x="36" y="66" width="768" height="16" rx="8"/></clipPath><g clip-path="url(#bar)">
 <rect x="36" y="66" width="329" height="16" fill="#3178c6"><animate attributeName="width" from="0" to="329" dur=".8s" begin="0s" fill="freeze"/></rect>
 <rect x="365" y="66" width="160" height="16" fill="#da5b0b"><animate attributeName="width" from="0" to="160" dur=".8s" begin="0.12s" fill="freeze"/></rect>
-<rect x="525" y="66" width="128" height="16" fill="#f1e05a"><animate attributeName="width" from="0" to="128" dur=".8s" begin="0.24s" fill="freeze"/></rect>
-<rect x="653" y="66" width="60" height="16" fill="#e34c26"><animate attributeName="width" from="0" to="60" dur=".8s" begin="0.36s" fill="freeze"/></rect>
-<rect x="713" y="66" width="53" height="16" fill="#663399"><animate attributeName="width" from="0" to="53" dur=".8s" begin="0.48s" fill="freeze"/></rect>
-<rect x="766" y="66" width="38" height="16" fill="#3572a5"><animate attributeName="width" from="0" to="38" dur=".8s" begin="0.6s" fill="freeze"/></rect>
+<rect x="525" y="66" width="129" height="16" fill="#f1e05a"><animate attributeName="width" from="0" to="129" dur=".8s" begin="0.24s" fill="freeze"/></rect>
+<rect x="654" y="66" width="60" height="16" fill="#e34c26"><animate attributeName="width" from="0" to="60" dur=".8s" begin="0.36s" fill="freeze"/></rect>
+<rect x="714" y="66" width="53" height="16" fill="#663399"><animate attributeName="width" from="0" to="53" dur=".8s" begin="0.48s" fill="freeze"/></rect>
+<rect x="767" y="66" width="37" height="16" fill="#3572a5"><animate attributeName="width" from="0" to="37" dur=".8s" begin="0.6s" fill="freeze"/></rect>
 </g>
 <rect x="36" y="98" width="12" height="12" fill="#3178c6" rx="3"/>
-<text x="56" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">42.9%</tspan></text>
+<text x="56" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">42.8%</tspan></text>
 <rect x="296" y="98" width="12" height="12" fill="#da5b0b" rx="3"/>
-<text x="316" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">Jupyter Notebook <tspan fill="#8b949e">20.9%</tspan></text>
+<text x="316" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">Jupyter Notebook <tspan fill="#8b949e">20.8%</tspan></text>
 <rect x="556" y="98" width="12" height="12" fill="#f1e05a" rx="3"/>
-<text x="576" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">16.7%</tspan></text>
+<text x="576" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">16.8%</tspan></text>
 <rect x="36" y="122" width="12" height="12" fill="#e34c26" rx="3"/>
 <text x="56" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c9d1d9">HTML <tspan fill="#8b949e">7.9%</tspan></text>
 <rect x="296" y="122" width="12" height="12" fill="#663399" rx="3"/>
