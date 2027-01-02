@@ -20,14 +20,14 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-<a href="https://github.com/ayush-dev-001/WardVoice"><img src="./assets/projects/WardVoice.svg" width="49%" alt="WardVoice"/></a>
-<a href="https://github.com/ayush-dev-001/LPU_Project"><img src="./assets/projects/LPU_Project.svg" width="49%" alt="LPU_Project"/></a>
+<a href="https://github.com/ayush-dev-001/FlagFlow"><img src="./assets/projects/FlagFlow.svg" width="49%" alt="FlagFlow"/></a>
+<a href="https://github.com/ayush-dev-001/Sarkar-Sathi"><img src="./assets/projects/Sarkar-Sathi.svg" width="49%" alt="Sarkar-Sathi"/></a>
 <br/>
 <a href="https://github.com/ayush-dev-001/Cardio"><img src="./assets/projects/Cardio.svg" width="49%" alt="Cardio"/></a>
-<a href="https://github.com/ayush-dev-001/FlagFlow"><img src="./assets/projects/FlagFlow.svg" width="49%" alt="FlagFlow"/></a>
+<a href="https://github.com/ayush-dev-001/WardVoice"><img src="./assets/projects/WardVoice.svg" width="49%" alt="WardVoice"/></a>
 <br/>
-<a href="https://github.com/ayush-dev-001/waste-managment"><img src="./assets/projects/waste-managment.svg" width="49%" alt="waste-managment"/></a>
-<a href="https://github.com/ayush-dev-001/reactProject"><img src="./assets/projects/reactProject.svg" width="49%" alt="reactProject"/></a>
+<a href="https://github.com/ayush-dev-001/viewport"><img src="./assets/projects/viewport.svg" width="49%" alt="viewport"/></a>
+<a href="https://github.com/ayush-dev-001/viewportlab"><img src="./assets/projects/viewportlab.svg" width="49%" alt="viewportlab"/></a>
 </p>
 <!-- PROJECTS:END -->
 
